@@ -4,7 +4,6 @@
 export DATE=$(date +"%Y%m%d")
 echo "DATE=$DATE" >> "$GITHUB_OUTPUT"
 export RELEASE=sid
-ARCH=$(uname -m)
 case "$ARCH" in
     x86_64) ARCH=amd64 ;;
     amd64) ARCH=amd64 ;;
